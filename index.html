@@ -6,34 +6,37 @@
 <title>綴花｜今日の一曲</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
   body {
     font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif;
     background: #fdfcf9;
     color: #3a3a3a;
-    min-height: 100vh;
+    height: 100dvh;
+    overflow: hidden;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    padding: 32px 24px;
+    padding: 16px 24px;
     text-align: center;
   }
   .frame {
     border: 1px solid #d8d2c4;
     outline: 1px solid #e8e2d4;
     outline-offset: 6px;
-    padding: 40px 28px 36px;
+    padding: 28px 28px 24px;
     max-width: 420px;
     width: 100%;
     background: #fff;
   }
-  .lead { font-size: 14px; letter-spacing: 0.3em; color: #8a8378; margin-bottom: 18px; }
+  .lead { font-size: 14px; letter-spacing: 0.3em; color: #8a8378; margin-bottom: 14px; }
   .thumb {
     width: 100%;
+    max-height: 30dvh;
     aspect-ratio: 16 / 9;
     object-fit: cover;
     border-radius: 6px;
-    margin-bottom: 24px;
+    margin-bottom: 18px;
     background: #f0ece2;
   }
   .title {
@@ -42,7 +45,7 @@
   }
   .motif {
     font-size: 15px; line-height: 1.9; color: #5c574e;
-    margin-bottom: 32px; white-space: nowrap; overflow: hidden;
+    margin-bottom: 22px; white-space: nowrap; overflow: hidden;
   }
   .play {
     display: inline-block;
@@ -69,9 +72,9 @@
     text-decoration: underline;
     text-underline-offset: 4px;
   }
-  .links { margin-top: 32px; font-size: 14px; letter-spacing: 0.1em; }
+  .links { margin-top: 20px; font-size: 14px; letter-spacing: 0.1em; }
   .links a { color: #5c574e; text-decoration: none; margin: 0 14px; }
-  .name { margin-top: 28px; font-size: 13px; letter-spacing: 0.25em; color: #a39b8c; }
+  .name { margin-top: 18px; font-size: 13px; line-height: 1.8; letter-spacing: 0.25em; color: #a39b8c; }
 </style>
 </head>
 <body>
